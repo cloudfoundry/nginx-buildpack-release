@@ -1,0 +1,27 @@
+name: nginx-buildpack
+version: 1.2.43
+commit_hash: c844e8d
+uncommitted_changes: false
+jobs:
+- name: nginx-buildpack
+  version: afd8954d023dc77a7f61618372a92ae9bc4617bec4a15de0ae21e449218019f7
+  fingerprint: afd8954d023dc77a7f61618372a92ae9bc4617bec4a15de0ae21e449218019f7
+  sha1: sha256:05a3abe187a602a2064a04351d4f2ccb3e5995617c6cd08c2f04aca07f2165e7
+  packages:
+  - nginx-buildpack-cflinuxfs5
+  - nginx-buildpack-cflinuxfs4
+packages:
+- name: nginx-buildpack-cflinuxfs4
+  version: 73a64e0a359623053976c775e97cfc539b8a1baad85c790b029474cd81023525
+  fingerprint: 73a64e0a359623053976c775e97cfc539b8a1baad85c790b029474cd81023525
+  sha1: sha256:5f19c99d837b9b7e0f8b8893880578938ff6808a0aba10de588218b8511cce4d
+  dependencies: []
+- name: nginx-buildpack-cflinuxfs5
+  version: 240af03cbf121fea3385b8c7ba76009ac358181ddcf9f20b094d224c28c40ad4
+  fingerprint: 240af03cbf121fea3385b8c7ba76009ac358181ddcf9f20b094d224c28c40ad4
+  sha1: sha256:daeb2b452c53156f3f81e50f9c0f27ce6047ab2fe6d2b304e1ac83a6942b26b6
+  dependencies: []
+license:
+  version: d498d3cee3a6e27c39db6ab190792bd5cfee804fa329fc550673d2801900dbdd
+  fingerprint: d498d3cee3a6e27c39db6ab190792bd5cfee804fa329fc550673d2801900dbdd
+  sha1: sha256:2e712a88764fd0546f1794a4d684e160611d780d09c1cd968eb814e8cfe1f582
