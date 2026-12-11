@@ -1,8 +1,8 @@
-nginx-buildpack/nginx_buildpack-cflinuxfs4-v1.2.43.zip:
-  size: 8885757
-  object_id: 4365c7f2-1063-4583-748b-0e841eb97805
-  sha: sha256:3aa5ac68263c0884ddd51f0ad0a7111478be653035ed1cc462388ab3117a802b
-nginx-buildpack/nginx_buildpack-cflinuxfs5-v1.2.43.zip:
-  size: 8885762
-  object_id: c78d49e4-9d72-45ab-6f58-b1197effcd86
-  sha: sha256:d367ba2eb7b780c6bc9a4ab8715e4c95a288429f2eea54be755877c013437a27
+nginx-buildpack/nginx_buildpack-cflinuxfs4-v1.2.44.zip:
+  size: 8885794
+  object_id: 1d6565a9-a190-4d63-64a3-1a046a70c7ec
+  sha: sha256:3168bbca4bebb293ae15e3ecb6e486d97a2bc31ea8bc8d1dfd24f07f496d23c9
+nginx-buildpack/nginx_buildpack-cflinuxfs5-v1.2.44.zip:
+  size: 8885796
+  object_id: 130527a4-9a21-4fce-6763-6231612caa7f
+  sha: sha256:10baa5c55ad2db0a7558d0907cc461fa0c4dd591318c7dbc82aa2f3db02d906f
